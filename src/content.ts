@@ -163,6 +163,7 @@ export const content: Record<Lang, Content> = {
 					description: 'A personal finance dashboard for tracking expenses, budgets and savings.',
 					tech: ['React', 'TypeScript', 'Firebase'],
 					github: 'https://github.com/anionce/anafinance',
+					demo: 'https://cala-demo.netlify.app',
 					image: calaImage,
 					caseStudy: {
 						problem:
@@ -191,6 +192,7 @@ export const content: Record<Lang, Content> = {
 					description: 'A home library for cataloguing, searching and sharing your books, with Goodreads import.',
 					tech: ['React', 'TypeScript', 'Firebase', 'Tailwind'],
 					github: 'https://github.com/anionce/jardin-de-papel',
+					demo: 'https://jardin-de-papel-demo.netlify.app',
 					image: jardinDePapelImage,
 					caseStudy: {
 						problem:
@@ -344,6 +346,7 @@ export const content: Record<Lang, Content> = {
 					description: 'Panel de finanzas personales para controlar gastos, presupuestos y ahorros.',
 					tech: ['React', 'TypeScript', 'Firebase'],
 					github: 'https://github.com/anionce/anafinance',
+					demo: 'https://cala-demo.netlify.app',
 					image: calaImage,
 					caseStudy: {
 						problem:
@@ -373,6 +376,7 @@ export const content: Record<Lang, Content> = {
 						'Una biblioteca en casa para catalogar, buscar y compartir tus libros, con importación desde Goodreads.',
 					tech: ['React', 'TypeScript', 'Firebase', 'Tailwind'],
 					github: 'https://github.com/anionce/jardin-de-papel',
+					demo: 'https://jardin-de-papel-demo.netlify.app',
 					image: jardinDePapelImage,
 					caseStudy: {
 						problem:
@@ -527,6 +531,7 @@ export const content: Record<Lang, Content> = {
 					description: 'Panell de finances personals per controlar despeses, pressupostos i estalvis.',
 					tech: ['React', 'TypeScript', 'Firebase'],
 					github: 'https://github.com/anionce/anafinance',
+					demo: 'https://cala-demo.netlify.app',
 					image: calaImage,
 					caseStudy: {
 						problem:
@@ -556,6 +561,7 @@ export const content: Record<Lang, Content> = {
 						'Una biblioteca a casa per catalogar, cercar i compartir els teus llibres, amb importació des de Goodreads.',
 					tech: ['React', 'TypeScript', 'Firebase', 'Tailwind'],
 					github: 'https://github.com/anionce/jardin-de-papel',
+					demo: 'https://jardin-de-papel-demo.netlify.app',
 					image: jardinDePapelImage,
 					caseStudy: {
 						problem:
