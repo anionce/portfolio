@@ -755,3 +755,99 @@ footer {
 		gap: 1rem;
 	}
 }
+
+/* Services (freelance mode) */
+.services-intro {
+	max-width: 720px;
+	color: var(--text-light);
+	line-height: 1.7;
+	margin-bottom: 2rem;
+}
+
+.services-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5rem;
+}
+
+.service {
+	padding: 1.75rem;
+}
+
+.service h3 {
+	margin: 0 0 0.75rem;
+}
+
+.service p {
+	color: var(--text-light);
+	line-height: 1.6;
+	margin: 0 0 1.25rem;
+}
+
+.service small {
+	display: block;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	font-size: 0.75rem;
+	color: var(--accent);
+	margin-bottom: 0.5rem;
+}
+
+.service ul {
+	padding-left: 1.1rem;
+	line-height: 1.7;
+}
+
+.services-footer {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-top: 2rem;
+	color: var(--text-light);
+}
+
+.services-footer .primary {
+	padding: 0.85rem 1.5rem;
+	border-radius: 999px;
+	background: var(--primary);
+	color: #fff;
+	transition: var(--transition);
+}
+
+.services-footer .primary:hover {
+	background: var(--primary-hover);
+}
+
+/* Case studies inside project cards */
+.case-study {
+	margin: 0 1.5rem;
+	line-height: 1.6;
+}
+
+.case-study dt {
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	font-size: 0.72rem;
+	color: var(--accent);
+	margin-top: 0.9rem;
+}
+
+.case-study dd {
+	margin: 0.2rem 0 0;
+	color: var(--text-light);
+}
+
+@media (max-width: 900px) {
+	.services-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.service-price {
+	display: block;
+	color: var(--primary);
+	font-size: 1.05rem;
+	margin-bottom: 1.25rem;
+}

@@ -7,18 +7,20 @@ type HeaderProps = {
 	t: Content;
 	lang: Lang;
 	onLangChange: (lang: Lang) => void;
+	showServices?: boolean;
 };
 
 const SECTIONS = ['projects', 'about', 'experience'] as const;
+type Section = 'services' | (typeof SECTIONS)[number];
 
-const NavLinks = ({ t, onNavigate }: { t: Content; onNavigate?: () => void }) =>
-	SECTIONS.map(section => (
+const NavLinks = ({ t, sections, onNavigate }: { t: Content; sections: readonly Section[]; onNavigate?: () => void }) =>
+	sections.map(section => (
 		<a key={section} href={`#${section}`} onClick={onNavigate}>
 			{t.nav[section]}
 		</a>
 	));
 
-const LanguageSwitch = ({ lang, onLangChange }: Omit<HeaderProps, 't'>) => (
+const LanguageSwitch = ({ lang, onLangChange }: Pick<HeaderProps, 'lang' | 'onLangChange'>) => (
 	<div className='lang-switch'>
 		{languages.map(({ code, label }) => (
 			<button
@@ -34,9 +36,10 @@ const LanguageSwitch = ({ lang, onLangChange }: Omit<HeaderProps, 't'>) => (
 	</div>
 );
 
-export const Header = ({ t, lang, onLangChange }: HeaderProps) => {
+export const Header = ({ t, lang, onLangChange, showServices = false }: HeaderProps) => {
 	const [menuOpen, setMenuOpen] = useState(false);
 	const closeMenu = () => setMenuOpen(false);
+	const sections: readonly Section[] = showServices ? ['services', ...SECTIONS] : SECTIONS;
 
 	return (
 		<header className='header'>
@@ -44,7 +47,7 @@ export const Header = ({ t, lang, onLangChange }: HeaderProps) => {
 				<div className='logo'>AG</div>
 				<div className='nav-right'>
 					<nav>
-						<NavLinks t={t} />
+						<NavLinks t={t} sections={sections} />
 					</nav>
 					<LanguageSwitch lang={lang} onLangChange={onLangChange} />
 					<ExternalLink className='github' href={GITHUB_URL}>
@@ -65,7 +68,7 @@ export const Header = ({ t, lang, onLangChange }: HeaderProps) => {
 			</div>
 
 			<div className={`container mobile-nav ${menuOpen ? 'open' : ''}`}>
-				<NavLinks t={t} onNavigate={closeMenu} />
+				<NavLinks t={t} sections={sections} onNavigate={closeMenu} />
 				<ExternalLink href={GITHUB_URL} onClick={closeMenu}>
 					GitHub →
 				</ExternalLink>

@@ -31,13 +31,28 @@ export const languages: { code: Lang; label: string }[] = [
 	{ code: 'ca', label: 'CA' },
 ];
 
+interface CaseStudy {
+	problem: string;
+	solution: string;
+	result: string;
+}
+
 interface Project {
 	title: string;
 	description: string;
+	/** Problem → solution → result, shown in place of the description when the services section is on. */
+	caseStudy?: CaseStudy;
 	tech: string[];
 	github: string;
 	demo?: string;
 	image: string;
+}
+
+interface ServiceItem {
+	title: string;
+	description: string;
+	price: string;
+	includes: string[];
 }
 
 interface ExperienceItem {
@@ -50,6 +65,7 @@ interface ExperienceItem {
 
 export interface Content {
 	nav: {
+		services: string;
 		projects: string;
 		about: string;
 		experience: string;
@@ -77,7 +93,16 @@ export interface Content {
 		heading: string;
 		liveDemo: string;
 		github: string;
+		caseLabels: CaseStudy;
 		items: Project[];
+	};
+	services: {
+		heading: string;
+		intro: string;
+		includesLabel: string;
+		price: string;
+		cta: string;
+		items: ServiceItem[];
 	};
 	about: {
 		heading: string;
@@ -102,6 +127,7 @@ export interface Content {
 export const content: Record<Lang, Content> = {
 	en: {
 		nav: {
+			services: 'Services',
 			projects: 'Projects',
 			about: 'About',
 			experience: 'Experience',
@@ -130,6 +156,7 @@ export const content: Record<Lang, Content> = {
 			heading: 'Selected Projects',
 			liveDemo: 'Live Demo',
 			github: 'GitHub',
+			caseLabels: { problem: 'The problem', solution: 'What I built', result: 'The result' },
 			items: [
 				{
 					title: 'Cala',
@@ -137,6 +164,13 @@ export const content: Record<Lang, Content> = {
 					tech: ['React', 'TypeScript', 'Firebase'],
 					github: 'https://github.com/anionce/anafinance',
 					image: calaImage,
+					caseStudy: {
+						problem:
+							'Keeping track of expenses, budgets and savings meant juggling spreadsheets that were tedious to update and hard to read at a glance.',
+						solution:
+							'A personal finance dashboard that brings expenses, budgets and savings goals together in one place.',
+						result: 'A clear view of where the money goes each month, without maintaining spreadsheets by hand.',
+					},
 				},
 				{
 					title: 'Movie Quest',
@@ -158,6 +192,54 @@ export const content: Record<Lang, Content> = {
 					tech: ['React', 'TypeScript', 'Firebase', 'Tailwind'],
 					github: 'https://github.com/anionce/jardin-de-papel',
 					image: jardinDePapelImage,
+					caseStudy: {
+						problem:
+							"A growing home library with no easy way to know what's on the shelves, find a specific book or share it.",
+						solution:
+							'A web app to catalogue, search and share the books at home, with a Goodreads import so the whole reading history comes in at once.',
+						result: 'The whole library searchable in seconds, with no manual data entry to get started.',
+					},
+				},
+			],
+		},
+		services: {
+			heading: 'Services',
+			intro: 'I help small teams and businesses turn messy processes into simple, well-built tools. Fixed scope, fixed price, and one person who takes care of it end to end: from understanding the problem to shipping the solution.',
+			includesLabel: "What's included",
+			price: 'Prices exclude VAT · Not sure where to start? A 90-minute diagnostic session is €120, deducted if we work together.',
+			cta: 'Tell me about your project',
+			items: [
+				{
+					title: 'From spreadsheets to a real tool',
+					price: 'From €1,200',
+					description: "A dashboard or small app for the process you're running on spreadsheets and email today.",
+					includes: [
+						'A session to map how you work today',
+						'Design and build of the tool',
+						'Hand-over and a short guide for your team',
+					],
+				},
+				{
+					title: 'AI automation',
+					price: 'From €750',
+					description:
+						'Assistants and workflows connected to the tools you already use, so repetitive work stops eating your time.',
+					includes: [
+						'Review of which tasks are worth automating',
+						'AI workflow or assistant connected to your tools',
+						'Testing with real cases and documentation',
+					],
+				},
+				{
+					title: 'From idea to MVP',
+					price: 'From €2,900',
+					description:
+						'A first usable version of your product, so you can put it in front of real users and learn fast.',
+					includes: [
+						'Scoping: what goes into the first version and what can wait',
+						'Design and build of the MVP',
+						'Launch support and next steps',
+					],
 				},
 			],
 		},
@@ -226,6 +308,7 @@ export const content: Record<Lang, Content> = {
 	},
 	es: {
 		nav: {
+			services: 'Servicios',
 			projects: 'Proyectos',
 			about: 'Sobre mí',
 			experience: 'Experiencia',
@@ -254,6 +337,7 @@ export const content: Record<Lang, Content> = {
 			heading: 'Proyectos Seleccionados',
 			liveDemo: 'Demo en vivo',
 			github: 'GitHub',
+			caseLabels: { problem: 'El problema', solution: 'Lo que hice', result: 'El resultado' },
 			items: [
 				{
 					title: 'Cala',
@@ -261,6 +345,13 @@ export const content: Record<Lang, Content> = {
 					tech: ['React', 'TypeScript', 'Firebase'],
 					github: 'https://github.com/anionce/anafinance',
 					image: calaImage,
+					caseStudy: {
+						problem:
+							'Controlar gastos, presupuestos y ahorros implicaba pelearse con hojas de cálculo pesadas de actualizar y difíciles de leer de un vistazo.',
+						solution:
+							'Un panel de finanzas personales que reúne gastos, presupuestos y objetivos de ahorro en un solo sitio.',
+						result: 'Una visión clara de en qué se va el dinero cada mes, sin mantener hojas de cálculo a mano.',
+					},
 				},
 				{
 					title: 'Movie Quest',
@@ -278,10 +369,59 @@ export const content: Record<Lang, Content> = {
 				},
 				{
 					title: 'Jardín de papel',
-					description: 'Una biblioteca en casa para catalogar, buscar y compartir tus libros, con importación desde Goodreads.',
+					description:
+						'Una biblioteca en casa para catalogar, buscar y compartir tus libros, con importación desde Goodreads.',
 					tech: ['React', 'TypeScript', 'Firebase', 'Tailwind'],
 					github: 'https://github.com/anionce/jardin-de-papel',
 					image: jardinDePapelImage,
+					caseStudy: {
+						problem:
+							'Una biblioteca en casa cada vez más grande, sin una forma fácil de saber qué hay en las estanterías, encontrar un libro concreto o compartirlo.',
+						solution:
+							'Una app web para catalogar, buscar y compartir los libros de casa, con importación desde Goodreads para traer todo el historial de lectura de una vez.',
+						result: 'Toda la biblioteca localizable en segundos, sin tener que meter datos a mano para empezar.',
+					},
+				},
+			],
+		},
+		services: {
+			heading: 'Servicios',
+			intro: 'Ayudo a equipos pequeños y negocios a convertir procesos caóticos en herramientas sencillas y bien hechas. Alcance cerrado, precio cerrado y una sola persona que se encarga de todo: desde entender el problema hasta entregar la solución.',
+			includesLabel: 'Qué incluye',
+			price: 'Precios sin IVA · ¿No sabes por dónde empezar? Sesión de diagnóstico de 90 minutos: 120 €, que se descuentan si seguimos adelante.',
+			cta: 'Cuéntame tu proyecto',
+			items: [
+				{
+					title: 'De Excel a herramienta',
+					price: 'Desde 1.200 €',
+					description: 'Un panel o una pequeña app para ese proceso que hoy llevas con hojas de cálculo y correos.',
+					includes: [
+						'Una sesión para entender cómo trabajáis hoy',
+						'Diseño y desarrollo de la herramienta',
+						'Entrega y una guía breve para tu equipo',
+					],
+				},
+				{
+					title: 'Automatización con IA',
+					price: 'Desde 750 €',
+					description:
+						'Asistentes y flujos conectados a las herramientas que ya usas, para que el trabajo repetitivo deje de comerse tu tiempo.',
+					includes: [
+						'Revisión de qué tareas vale la pena automatizar',
+						'Flujo o asistente con IA conectado a tus herramientas',
+						'Pruebas con casos reales y documentación',
+					],
+				},
+				{
+					title: 'De la idea al MVP',
+					price: 'Desde 2.900 €',
+					description:
+						'Una primera versión usable de tu producto, para ponerla delante de usuarios reales y aprender rápido.',
+					includes: [
+						'Definición: qué entra en la primera versión y qué puede esperar',
+						'Diseño y desarrollo del MVP',
+						'Acompañamiento en el lanzamiento y siguientes pasos',
+					],
 				},
 			],
 		},
@@ -351,6 +491,7 @@ export const content: Record<Lang, Content> = {
 	},
 	ca: {
 		nav: {
+			services: 'Serveis',
 			projects: 'Projectes',
 			about: 'Sobre mi',
 			experience: 'Experiència',
@@ -379,6 +520,7 @@ export const content: Record<Lang, Content> = {
 			heading: 'Projectes Seleccionats',
 			liveDemo: 'Demo en directe',
 			github: 'GitHub',
+			caseLabels: { problem: 'El problema', solution: 'El que vaig fer', result: 'El resultat' },
 			items: [
 				{
 					title: 'Cala',
@@ -386,6 +528,13 @@ export const content: Record<Lang, Content> = {
 					tech: ['React', 'TypeScript', 'Firebase'],
 					github: 'https://github.com/anionce/anafinance',
 					image: calaImage,
+					caseStudy: {
+						problem:
+							'Controlar despeses, pressupostos i estalvis volia dir barallar-se amb fulls de càlcul feixucs d’actualitzar i difícils de llegir d’un cop d’ull.',
+						solution:
+							'Un panell de finances personals que reuneix despeses, pressupostos i objectius d’estalvi en un sol lloc.',
+						result: 'Una visió clara d’en què es gasten els diners cada mes, sense mantenir fulls de càlcul a mà.',
+					},
 				},
 				{
 					title: 'Movie Quest',
@@ -403,10 +552,59 @@ export const content: Record<Lang, Content> = {
 				},
 				{
 					title: 'Jardín de papel',
-					description: 'Una biblioteca a casa per catalogar, cercar i compartir els teus llibres, amb importació des de Goodreads.',
+					description:
+						'Una biblioteca a casa per catalogar, cercar i compartir els teus llibres, amb importació des de Goodreads.',
 					tech: ['React', 'TypeScript', 'Firebase', 'Tailwind'],
 					github: 'https://github.com/anionce/jardin-de-papel',
 					image: jardinDePapelImage,
+					caseStudy: {
+						problem:
+							'Una biblioteca a casa cada cop més gran, sense una manera fàcil de saber què hi ha als prestatges, trobar un llibre concret o compartir-lo.',
+						solution:
+							'Una app web per catalogar, cercar i compartir els llibres de casa, amb importació des de Goodreads per portar tot l’historial de lectura d’un sol cop.',
+						result: 'Tota la biblioteca localitzable en segons, sense haver d’introduir dades a mà per començar.',
+					},
+				},
+			],
+		},
+		services: {
+			heading: 'Serveis',
+			intro: 'Ajudo equips petits i negocis a convertir processos caòtics en eines senzilles i ben fetes. Abast tancat, preu tancat i una sola persona que se n’encarrega de tot: des d’entendre el problema fins a lliurar la solució.',
+			includesLabel: 'Què inclou',
+			price: 'Preus sense IVA · No saps per on començar? Sessió de diagnosi de 90 minuts: 120 €, que es descompten si seguim endavant.',
+			cta: 'Explica’m el teu projecte',
+			items: [
+				{
+					title: 'De l’Excel a l’eina',
+					price: 'Des de 1.200 €',
+					description: 'Un panell o una petita app per a aquell procés que avui portes amb fulls de càlcul i correus.',
+					includes: [
+						'Una sessió per entendre com treballeu avui',
+						'Disseny i desenvolupament de l’eina',
+						'Lliurament i una guia breu per al teu equip',
+					],
+				},
+				{
+					title: 'Automatització amb IA',
+					price: 'Des de 750 €',
+					description:
+						'Assistents i fluxos connectats a les eines que ja fas servir, perquè la feina repetitiva deixi de menjar-te el temps.',
+					includes: [
+						'Revisió de quines tasques val la pena automatitzar',
+						'Flux o assistent amb IA connectat a les teves eines',
+						'Proves amb casos reals i documentació',
+					],
+				},
+				{
+					title: 'De la idea al MVP',
+					price: 'Des de 2.900 €',
+					description:
+						'Una primera versió usable del teu producte, per posar-la davant d’usuaris reals i aprendre ràpid.',
+					includes: [
+						'Definició: què entra a la primera versió i què pot esperar',
+						'Disseny i desenvolupament del MVP',
+						'Acompanyament en el llançament i següents passos',
+					],
 				},
 			],
 		},
