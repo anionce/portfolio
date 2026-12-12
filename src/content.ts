@@ -2,6 +2,7 @@ import calaImage from './assets/projects/cala.png';
 import movieQuestImage from './assets/projects/movie-quest.png';
 import filmRouletteImage from './assets/projects/film-roulette.png';
 import jardinDePapelImage from './assets/projects/jardin-de-papel.png';
+import cuisineImage from './assets/projects/la-cuisine.png';
 
 export type Lang = 'en' | 'es' | 'ca';
 
@@ -40,7 +41,6 @@ interface CaseStudy {
 interface Project {
 	title: string;
 	description: string;
-	/** Problem → solution → result, shown in place of the description when the services section is on. */
 	caseStudy?: CaseStudy;
 	tech: string[];
 	github: string;
@@ -200,6 +200,22 @@ export const content: Record<Lang, Content> = {
 						solution:
 							'A web app to catalogue, search and share the books at home, with a Goodreads import so the whole reading history comes in at once.',
 						result: 'The whole library searchable in seconds, with no manual data entry to get started.',
+					},
+				},
+				{
+					title: 'La cuisine de ma copine',
+					description:
+						'A shared cookbook and shopping list for people who cook together, with voice notes and ideas for what to cook today.',
+					tech: ['React', 'TypeScript', 'Firebase', 'Tailwind'],
+					github: 'https://github.com/anionce/la-cuisine-de-ma-copine',
+					demo: 'https://la-cuisine-demo.netlify.app',
+					image: cuisineImage,
+					caseStudy: {
+						problem:
+							'Cooking together meant recipes scattered across links, chats and memory, and a shopping list nobody kept up to date.',
+						solution:
+							'A mobile-first web app with a shared recipe book, voice notes, ideas based on what is in the fridge and a live shopping list linked to the Bonpreu online shop.',
+						result: 'Recipes, ideas and shopping in one place, in sync for everyone who shares the kitchen.',
 					},
 				},
 			],
@@ -386,6 +402,22 @@ export const content: Record<Lang, Content> = {
 						result: 'Toda la biblioteca localizable en segundos, sin tener que meter datos a mano para empezar.',
 					},
 				},
+				{
+					title: 'La cuisine de ma copine',
+					description:
+						'Un recetario y una lista de la compra compartidos para quienes cocinan juntos, con notas de voz e ideas para decidir qué cocinar hoy.',
+					tech: ['React', 'TypeScript', 'Firebase', 'Tailwind'],
+					github: 'https://github.com/anionce/la-cuisine-de-ma-copine',
+					demo: 'https://la-cuisine-demo.netlify.app',
+					image: cuisineImage,
+					caseStudy: {
+						problem:
+							'Cocinar juntos suponía tener las recetas repartidas entre enlaces, chats y la memoria, y una lista de la compra que nadie mantenía al día.',
+						solution:
+							'Una app web pensada para el móvil, con recetario compartido, notas de voz, ideas a partir de lo que hay en la nevera y una lista de la compra en tiempo real enlazada con la tienda online de Bonpreu.',
+						result: 'Recetas, ideas y compra en un solo sitio, sincronizados para todos los que comparten cocina.',
+					},
+				},
 			],
 		},
 		services: {
@@ -569,6 +601,22 @@ export const content: Record<Lang, Content> = {
 						solution:
 							'Una app web per catalogar, cercar i compartir els llibres de casa, amb importació des de Goodreads per portar tot l’historial de lectura d’un sol cop.',
 						result: 'Tota la biblioteca localitzable en segons, sense haver d’introduir dades a mà per començar.',
+					},
+				},
+				{
+					title: 'La cuisine de ma copine',
+					description:
+						'Un receptari i una llista de la compra compartits per a qui cuina en companyia, amb notes de veu i idees per decidir què cuinar avui.',
+					tech: ['React', 'TypeScript', 'Firebase', 'Tailwind'],
+					github: 'https://github.com/anionce/la-cuisine-de-ma-copine',
+					demo: 'https://la-cuisine-demo.netlify.app',
+					image: cuisineImage,
+					caseStudy: {
+						problem:
+							'Cuinar en companyia volia dir tenir les receptes repartides entre enllaços, xats i la memòria, i una llista de la compra que ningú no mantenia al dia.',
+						solution:
+							'Una app web pensada per al mòbil, amb receptari compartit, notes de veu, idees a partir del que hi ha a la nevera i una llista de la compra en temps real enllaçada amb la botiga en línia de Bonpreu.',
+						result: 'Receptes, idees i compra en un sol lloc, sincronitzats per a tothom que comparteix la cuina.',
 					},
 				},
 			],
