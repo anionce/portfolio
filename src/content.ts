@@ -178,6 +178,7 @@ export const content: Record<Lang, Content> = {
 					description: 'Guess the movie from a series of clues before you run out of guesses.',
 					tech: ['React', 'Redux Toolkit', 'i18next'],
 					github: 'https://github.com/anionce/movie-quest',
+					demo: 'https://the-movie-quest.netlify.app',
 					image: movieQuestImage,
 				},
 				{
@@ -185,6 +186,7 @@ export const content: Record<Lang, Content> = {
 					description: 'Spin up a random, personalized movie recommendation for your next watch.',
 					tech: ['React', 'Redux Toolkit', 'MUI'],
 					github: 'https://github.com/anionce/film-roulette',
+					demo: 'https://filmroulette.netlify.app',
 					image: filmRouletteImage,
 				},
 				{
@@ -274,20 +276,30 @@ export const content: Record<Lang, Content> = {
 			items: [
 				{
 					role: 'Product Engineer',
-					company: 'Signaturit Group',
-					period: '2022–Present',
+					company: 'Signaturit Group (Namirial)',
+					period: '2026–Present',
 					summary:
-						"Product-minded engineer on Signaturit's e-signature platform, owning customer-facing features end to end.",
+						'Grew from Software Engineer into a product-focused role, partnering with the Product Owner on what we build and why, while still building it myself.',
 					bullets: [
-						'Ship customer-facing features in React and TypeScript, from shaping requirements with Product and Design to release and post-launch support',
-						'Own quality in production: code reviews, QA validation, releases and incident investigation',
-						'Build internal tools, AI-assisted workflows and MCP servers that automate repetitive work for the team',
-						'Iterate on shipped features using feedback from customers, Support and teammates',
+						'Work alongside the Product Owner on discovery and prioritisation: refining user stories, defining acceptance criteria and slicing work into shippable increments',
+						'Turn customer and Support feedback into product decisions, drawing on my years on the customer side',
+						'Build AI-assisted workflows and MCP servers',
+					],
+				},
+				{
+					role: 'Software Engineer',
+					company: 'Signaturit Group (Namirial)',
+					period: '2022–2026',
+					summary: "Built and shipped customer-facing features on Signaturit's e-signature platform.",
+					bullets: [
+						'Developed customer-facing features in React and TypeScript, working closely with Product and Design',
+						'Owned quality through the full delivery cycle: code reviews, QA validation, production releases and incident investigation',
+						'Built internal tools and early AI-assisted workflows to automate repetitive work for the team',
 					],
 				},
 				{
 					role: 'Technical Support Engineer',
-					company: 'Signaturit Group',
+					company: 'Signaturit Group (Namirial)',
 					period: '2021–2022',
 					summary: 'Bridge between customers and engineering for the Signaturit product and API.',
 					bullets: [
@@ -296,21 +308,6 @@ export const content: Record<Lang, Content> = {
 						'Reproduced and documented bugs so engineering could fix them quickly',
 					],
 				},
-				{
-					role: 'Customer Support Team Lead',
-					company: 'Signaturit Group',
-					period: '2020–2022',
-					summary: 'Led the customer support team with a focus on automation and close collaboration with Tech.',
-					bullets: [
-						'Automated support workflows in Zendesk (macros, triggers, Answer Bot) to reduce manual work',
-						'Built reporting with SQL and Zendesk Explore to track performance and recurring product issues',
-						'Triaged and prioritised escalations together with engineering',
-						'Ran 1:1s, onboarding and training; owned internal and external documentation',
-					],
-				},
-				{ role: 'Customer Support Specialist', company: 'Signaturit Group', period: '2018–2020' },
-				{ role: 'Account Manager', company: 'Littio', period: '2016–2018' },
-				{ role: 'Content Editor & Translator', company: 'Appszoom', period: '2011–2016' },
 			],
 		},
 		stack: {
@@ -377,6 +374,7 @@ export const content: Record<Lang, Content> = {
 					description: 'Adivina la película a partir de una serie de pistas antes de quedarte sin intentos.',
 					tech: ['React', 'Redux Toolkit', 'i18next'],
 					github: 'https://github.com/anionce/movie-quest',
+					demo: 'https://the-movie-quest.netlify.app',
 					image: movieQuestImage,
 				},
 				{
@@ -384,6 +382,7 @@ export const content: Record<Lang, Content> = {
 					description: 'Descubre qué ver con una recomendación de película al azar, hecha a tu medida.',
 					tech: ['React', 'Redux Toolkit', 'MUI'],
 					github: 'https://github.com/anionce/film-roulette',
+					demo: 'https://filmroulette.netlify.app',
 					image: filmRouletteImage,
 				},
 				{
@@ -474,44 +473,38 @@ export const content: Record<Lang, Content> = {
 			items: [
 				{
 					role: 'Product Engineer',
-					company: 'Signaturit Group',
-					period: '2022–Presente',
+					company: 'Signaturit Group (Namirial)',
+					period: '2026–Presente',
 					summary:
-						'Con mentalidad de producto, me encargo de funcionalidades de cara al cliente de principio a fin en la plataforma de firma electrónica de Signaturit.',
+						'He pasado de Software Engineer a un rol centrado en producto: decido junto con Producto qué creamos y por qué, y sigo creándolo yo.',
 					bullets: [
-						'Lanzo funcionalidades de cara al cliente con React y TypeScript, desde definir los requisitos con Producto y Diseño hasta la release y el soporte posterior',
-						'Me encargo de la calidad en producción: code reviews, validación de QA, releases e investigación de incidencias',
-						'Creo herramientas internas, flujos de trabajo con IA y servidores MCP que automatizan tareas repetitivas del equipo',
-						'Itero sobre las funcionalidades lanzadas a partir del feedback de clientes, Soporte y compañeros',
+						'Participo con Producto en el discovery y la priorización: refino historias de usuario, defino criterios de aceptación y divido el trabajo en entregas que se pueden publicar',
+						'Convierto el feedback de clientes y de Soporte en decisiones de producto, apoyándome en mis años de trato con clientes',
+						'Creo flujos de trabajo asistidos por IA y servidores MCP',
+					],
+				},
+				{
+					role: 'Software Engineer',
+					company: 'Signaturit Group (Namirial)',
+					period: '2022–2026',
+					summary: 'Creé y publiqué funcionalidades para clientes en la plataforma de firma electrónica de Signaturit.',
+					bullets: [
+						'Desarrollé funcionalidades en React y TypeScript, en estrecha colaboración con Producto y Diseño',
+						'Me ocupé de la calidad en todo el ciclo de entrega: revisiones de código, validación de QA, releases a producción e investigación de incidencias',
+						'Creé herramientas internas y los primeros flujos con IA para automatizar tareas repetitivas del equipo',
 					],
 				},
 				{
 					role: 'Technical Support Engineer',
-					company: 'Signaturit Group',
+					company: 'Signaturit Group (Namirial)',
 					period: '2021–2022',
-					summary: 'Puente entre los clientes e ingeniería para el producto y la API de Signaturit.',
+					summary: 'El puente entre clientes e ingeniería para el producto y la API de Signaturit.',
 					bullets: [
 						'Soporte de nivel 2 del producto y de la API pública',
-						'Investigué incidencias en AWS, MySQL, Datadog y Sentry',
-						'Reproduje y documenté bugs para que ingeniería pudiera corregirlos rápido',
+						'Investigación de incidencias en AWS, MySQL, Datadog y Sentry',
+						'Reproducción y documentación de bugs para que ingeniería pudiera resolverlos rápido',
 					],
 				},
-				{
-					role: 'Customer Support Team Lead',
-					company: 'Signaturit Group',
-					period: '2020–2022',
-					summary:
-						'Lideré el equipo de soporte al cliente, con foco en la automatización y en una colaboración estrecha con Tech.',
-					bullets: [
-						'Automaticé flujos de soporte en Zendesk (macros, triggers, Answer Bot) para reducir trabajo manual',
-						'Creé informes con SQL y Zendesk Explore para seguir el rendimiento y los problemas recurrentes del producto',
-						'Clasifiqué y prioricé escalados junto con ingeniería',
-						'Hice 1:1s, onboarding y formación, y me encargué de la documentación interna y externa',
-					],
-				},
-				{ role: 'Customer Support Specialist', company: 'Signaturit Group', period: '2018–2020' },
-				{ role: 'Account Manager', company: 'Littio', period: '2016–2018' },
-				{ role: 'Content Editor & Translator', company: 'Appszoom', period: '2011–2016' },
 			],
 		},
 		stack: {
@@ -578,6 +571,7 @@ export const content: Record<Lang, Content> = {
 					description: "Endevina la pel·lícula a partir d'una sèrie de pistes abans de quedar-te sense intents.",
 					tech: ['React', 'Redux Toolkit', 'i18next'],
 					github: 'https://github.com/anionce/movie-quest',
+					demo: 'https://the-movie-quest.netlify.app',
 					image: movieQuestImage,
 				},
 				{
@@ -585,6 +579,7 @@ export const content: Record<Lang, Content> = {
 					description: "Descobreix què veure amb una recomanació de pel·lícula a l'atzar, feta a mida.",
 					tech: ['React', 'Redux Toolkit', 'MUI'],
 					github: 'https://github.com/anionce/film-roulette',
+					demo: 'https://filmroulette.netlify.app',
 					image: filmRouletteImage,
 				},
 				{
@@ -676,44 +671,39 @@ export const content: Record<Lang, Content> = {
 			items: [
 				{
 					role: 'Product Engineer',
-					company: 'Signaturit Group',
-					period: '2022–Actualitat',
+					company: 'Signaturit Group (Namirial)',
+					period: '2026–Actualitat',
 					summary:
-						"Amb mentalitat de producte, m'encarrego de funcionalitats de cara al client de principi a fi a la plataforma de signatura electrònica de Signaturit.",
+						'He passat de Software Engineer a un rol centrat en producte: decideixo amb Producte què creem i per què, i continuo creant-ho jo.',
 					bullets: [
-						'Llanço funcionalitats de cara al client amb React i TypeScript, des de definir els requisits amb Producte i Disseny fins a la release i el suport posterior',
-						"Em responsabilitzo de la qualitat en producció: code reviews, validació de QA, releases i investigació d'incidències",
-						"Creo eines internes, fluxos de treball amb IA i servidors MCP que automatitzen tasques repetitives de l'equip",
-						'Itero sobre les funcionalitats llançades a partir del feedback de clients, Suport i companys',
+						"Participo amb Producte en el discovery i la priorització: refino històries d'usuari, defineixo criteris d'acceptació i divideixo la feina en lliuraments que es poden publicar",
+						'Converteixo el feedback de clients i de Suport en decisions de producte, aprofitant els anys que he passat tractant amb clients',
+						'Creo fluxos de treball assistits per IA i servidors MCP',
+					],
+				},
+				{
+					role: 'Software Engineer',
+					company: 'Signaturit Group (Namirial)',
+					period: '2022–2026',
+					summary:
+						'Vaig crear i publicar funcionalitats per a clients a la plataforma de signatura electrònica de Signaturit.',
+					bullets: [
+						'Vaig desenvolupar funcionalitats amb React i TypeScript, treballant colze a colze amb Producte i Disseny',
+						"Em vaig ocupar de la qualitat en tot el cicle de lliurament: revisions de codi, validació de QA, releases a producció i investigació d'incidències",
+						"Vaig crear eines internes i els primers fluxos amb IA per automatitzar tasques repetitives de l'equip",
 					],
 				},
 				{
 					role: 'Technical Support Engineer',
-					company: 'Signaturit Group',
+					company: 'Signaturit Group (Namirial)',
 					period: '2021–2022',
-					summary: "Pont entre els clients i enginyeria per al producte i l'API de Signaturit.",
+					summary: "El pont entre clients i enginyeria per al producte i l'API de Signaturit.",
 					bullets: [
 						"Suport de nivell 2 del producte i de l'API pública",
-						'Vaig investigar incidències a AWS, MySQL, Datadog i Sentry',
-						'Vaig reproduir i documentar bugs perquè enginyeria els pogués corregir ràpidament',
+						"Investigació d'incidències a AWS, MySQL, Datadog i Sentry",
+						'Reproducció i documentació de bugs perquè enginyeria els pogués resoldre ràpid',
 					],
 				},
-				{
-					role: 'Customer Support Team Lead',
-					company: 'Signaturit Group',
-					period: '2020–2022',
-					summary:
-						"Vaig liderar l'equip de suport al client, amb focus en l'automatització i en una col·laboració estreta amb Tech.",
-					bullets: [
-						'Vaig automatitzar fluxos de suport a Zendesk (macros, triggers, Answer Bot) per reduir feina manual',
-						'Vaig crear informes amb SQL i Zendesk Explore per seguir el rendiment i els problemes recurrents del producte',
-						'Vaig classificar i prioritzar escalats juntament amb enginyeria',
-						'Vaig fer 1:1s, onboarding i formació, i em vaig encarregar de la documentació interna i externa',
-					],
-				},
-				{ role: 'Customer Support Specialist', company: 'Signaturit Group', period: '2018–2020' },
-				{ role: 'Account Manager', company: 'Littio', period: '2016–2018' },
-				{ role: 'Content Editor & Translator', company: 'Appszoom', period: '2011–2016' },
 			],
 		},
 		stack: {
